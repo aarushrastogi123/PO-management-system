@@ -63,7 +63,7 @@ let total = subtotal+tax
 
 return(
 
-<div style={{maxWidth:"1000px",margin:"40px auto"}}>
+<div style={{maxWidth:"1000px"}}>
 
 <Paper elevation={4} style={{padding:"30px"}}>
 
@@ -144,7 +144,7 @@ InputProps={{readOnly:true}}
 
 <br/>
 
-<Button variant="contained" onClick={addRow}>
+<Button variant="contained" color="primary" onClick={addRow} sx={{marginRight:2}}>
 Add Product
 </Button>
 
